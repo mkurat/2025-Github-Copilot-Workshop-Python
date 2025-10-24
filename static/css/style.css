@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(135deg, #7b7bda 0%, #a3a3e6 100%);
+    font-family: 'Segoe UI', 'Meiryo', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    background: #f8f8fc;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(80, 80, 160, 0.18);
+    width: 340px;
+    margin: 40px auto;
+    padding: 32px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #333;
+}
+.timer-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+}
+.status {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+.time {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #333;
+    margin: 12px 0;
+}
+.button-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+button.primary {
+    background: linear-gradient(90deg, #7b7bda 0%, #a3a3e6 100%);
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 8px 32px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(80, 80, 160, 0.10);
+    transition: background 0.2s;
+}
+button.primary:hover {
+    background: linear-gradient(90deg, #6a6ad1 0%, #8c8ce0 100%);
+}
+button.secondary {
+    background: #fff;
+    color: #7b7bda;
+    border: 2px solid #a3a3e6;
+    border-radius: 24px;
+    padding: 8px 32px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(80, 80, 160, 0.08);
+    transition: border 0.2s;
+}
+button.secondary:hover {
+    border-color: #7b7bda;
+}
+.progress-box {
+    background: #f0f0fa;
+    border-radius: 16px;
+    padding: 16px;
+    width: 100%;
+    margin-top: 8px;
+    box-sizing: border-box;
+}
+.progress-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+.progress-row div {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #333;
+}
+.progress-row span {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #7b7bda;
+}
